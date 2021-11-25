@@ -16,6 +16,6 @@ The opening page provides you will access to the navigation toolbar, to search, 
 
 Once you have logged in to Application X, you are brought to the opening page of the application. This page, by default, displays important information, -including your most important reports, community posts, information about upcoming releases and additions to the documentation for Application X.
 
-https://www.dropbox.com/s/ekswwmd247aeikv/001_Opening_Page.jpg?dl=0
+![Opening Page](https://www.dropbox.com/s/ekswwmd247aeikv/001_Opening_Page.jpg?dl=0)
 
 
