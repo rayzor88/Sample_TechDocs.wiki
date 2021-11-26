@@ -6,3 +6,14 @@ The Asset Canvas lets you quickly and efficiently build workflows around sourcin
 
 ![Asset Canvas](https://github.com/rayzor88/Sample_TechDocs/blob/main/004_Asset_Workflow.jpg)
 
+# Work Area
+
+The work area is the area in the middle of the page and below the toolbars and the status bar. This is where you work on your marketing asset, where you drag elements or insertable components.
+
+# Object Toolbar and Menus
+
+When you are working with a specific asset, you will see a toolbar near the right-hand top of the page that gives you access to the tools for that specific asset. The tools are usually similar from one area to the next, although the details and menu items change. 
+
+# Asset Chooser
+
+When you are in an asset area of the application and you want to view or edit an existing asset, you click Open, then select the asset in the Chooser.
