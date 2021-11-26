@@ -16,7 +16,7 @@ The opening page provides you will access to the navigation toolbar, to search, 
 
 Once you have logged in to Application X, you are brought to the opening page of the application. This page, by default, displays important information, -including your most important reports, community posts, information about upcoming releases and additions to the documentation for Application X.
 
-
+![Opening Page](https://github.com/rayzor88/Sample_TechDocs/blob/main/001_Opening_Page.jpg)
 
 Here are some examples of some of the standard reports you will be able to access in Application X.
 
