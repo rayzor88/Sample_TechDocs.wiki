@@ -17,3 +17,7 @@ When you are working with a specific asset, you will see a toolbar near the righ
 # Asset Chooser
 
 When you are in an asset area of the application and you want to view or edit an existing asset, you click Open, then select the asset in the Chooser.
+
+# Tools Panel
+
+You can select a component in the work area, then access the Tools panel (click the Tools button on the left) to control the style, dimensions, fonts used, etc., for that component. The tools in the Tools panel change depending on the component you are configuring. For example, if you select text, then open the Tools panel, you will see the following tools to allow you to set the font, size, weight, alignment, color and background color, and more for the selected text. You can switch between tool sets for that marketing object by clicking the buttons at the top of the panel.
