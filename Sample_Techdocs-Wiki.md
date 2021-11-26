@@ -2,17 +2,16 @@
 
 This wiki demonstrates an example of how to write technical documentation using the Wiki feature in GitHub. The sample is shown below and on additional linked pages (see the Table of Contents to the right).
 
-# Basic Features of Application X
-## Introduction to Application X
+# Introduction to Application X
 
 Application X has been redesigned from the ground up to be easier to use, more intuitive, and more efficient for building your assets. The focus is the Asset Canvas, where you can assemble asset elements such as inventory, cost per unit, and features and use availability as criteria for asset ordering. Some of the major innovations and tools are described in this article.
 You can drill down in the following sections to get more information about new features.
 
-## Features on the Opening Page
+# Features on the Opening Page
 
 The opening page provides you will access to the navigation toolbar, to search, help, feedback and logout on the management toolbar, and to additional relevant information in the body of the page.
 
-### Opening Page Information
+## Opening Page Information
 
 Once you have logged in to Application X, you are brought to the opening page of the application. This page, by default, displays important information, -including your most important reports, community posts, information about upcoming releases and additions to the documentation for Application X.
 
@@ -24,7 +23,7 @@ Here are some examples of some of the standard reports you will be able to acces
 --- | --- | ---
 | Status of the product supply chain, by quarter | Quantity of inventory of the product in all company warehouses | Average cost of product, by quarter |
 
-### Navigation Toolbar
+## Navigation Toolbar
 
 The navigation toolbar at the very top of the page gives you access to all of the major areas and objects in Application X.
 
@@ -35,7 +34,7 @@ The navigation toolbar at the very top of the page gives you access to all of th
 * Reports - access reports, including standard and custom reports
 * Setup - view and modify the way information is presented in Application X, including report formatting and data sources
 
-### Management Toolbar
+## Management Toolbar
 
 The management toolbar is located to the right of the navigation toolbar.
 
