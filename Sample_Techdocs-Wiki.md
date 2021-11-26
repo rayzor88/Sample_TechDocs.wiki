@@ -30,6 +30,11 @@ The navigation toolbar at the very top of the page gives you access to all of th
 
 ![Navigation Toolbar](https://github.com/rayzor88/Sample_TechDocs/blob/main/002_Navigation_Toolbar.jpg)
 
+* Assets - drill down into information about a specific product
+* Inventory - view metrics on current and projected inventory for a particular product, a group of products, or all products
+* Reports - access reports, including standard and custom reports
+* Setup - view and modify the way information is presented in Application X, including report formatting and data sources
+
 ### Management Toolbar
 
 The management toolbar is located to the right of the navigation toolbar.
