@@ -2,7 +2,7 @@
 
 This wiki demonstrates an example of how to write technical documentation using the Wiki feature in GitHub. The sample is shown below and on additional linked pages (see the Table of Contents to the right).
 
-# Getting Started User Guide
+# Basic Features of Application X
 ## Introduction to Application X
 
 Application X has been redesigned from the ground up to be easier to use, more intuitive, and more efficient for building your assets. The focus is the Asset Canvas, where you can assemble asset elements such as inventory, cost per unit, and features and use availability as criteria for asset ordering. Some of the major innovations and tools are described in this article.
