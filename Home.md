@@ -18,9 +18,9 @@ Once you have logged in to Application X, you are brought to the opening page of
 
 Here are some examples of some of the standard reports you will be able to access in Application X.
 
-| col 1 | col 2 | col 3|
+| Supply Chain Status | Inventory | Average Cost |
 --- | --- | ---
-| col 1 text | col 2 text | col 3 text |
+| Status of the product supply chain, by quarter | Quantity of inventory of the product in all company warehouses | Average cost of product, by quarter |
 
 
 
