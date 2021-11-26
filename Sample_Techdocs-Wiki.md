@@ -24,6 +24,10 @@ Here are some examples of some of the standard reports you will be able to acces
 --- | --- | ---
 | Status of the product supply chain, by quarter | Quantity of inventory of the product in all company warehouses | Average cost of product, by quarter |
 
+### Navigation Toolbar
+
+The navigation toolbar at the very top of the page gives you access to all of the major areas and objects in Application X.
+
 
 
 
