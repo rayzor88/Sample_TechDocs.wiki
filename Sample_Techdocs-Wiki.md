@@ -29,16 +29,24 @@ The navigation toolbar at the very top of the page gives you access to all of th
 
 ![Navigation Toolbar](https://github.com/rayzor88/Sample_TechDocs/blob/main/002_Navigation_Toolbar.jpg)
 
-* Assets - drill down into information about a specific product
-* Inventory - view metrics on current and projected inventory for a particular product, a group of products, or all products
-* Reports - access reports, including standard and custom reports
-* Setup - view and modify the way information is presented in Application X, including report formatting and data sources
+* Assets - You can drill down into information about a specific product.
+* Inventory - View metrics about current and projected inventory for a particular product, a group of products, or all products.
+* Reports - Access reports, including standard and custom reports.
+* Setup - View and modify the way information is presented in Application X, including report formatting and data sources.
 
 ## Management Toolbar
 
 The management toolbar is located to the right of the navigation toolbar.
 
 ![Management Toolbar](https://github.com/rayzor88/Sample_Techdocs/blob/main/003_Management_Toolbar.jpg)
+
+The management toolbar gives you access to several functions:
+
+* Search - You can search all the assets in the warehouse chain. You can include wildcards (? for a single character, * for multiple characters).
+* Help - Click this button to open the Customer Portal where you can find articles, documents, and videos about how to use the application.
+* Log Out - Click this button to log out of Application X. Click OK in the confirmation window to confirm that you want to leave Application X.
+
+
 
 
 
