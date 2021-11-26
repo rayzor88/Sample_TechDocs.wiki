@@ -1,6 +1,6 @@
 # Welcome to the Sample_TechDocs wiki!
 
-This wiki demonstrates an example of how to write technical documentation. The sample uses the Wiki feature in GitHub to facilitate development of the documentation.
+This wiki demonstrates an example of how to write technical documentation using the Wiki feature in GitHub. The sample is shown below and on additional linked pages (see the Table of Contents to the right).
 
 # Getting Started User Guide
 ## Introduction to Application X
