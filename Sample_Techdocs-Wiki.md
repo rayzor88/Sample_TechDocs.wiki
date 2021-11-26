@@ -28,6 +28,14 @@ Here are some examples of some of the standard reports you will be able to acces
 
 The navigation toolbar at the very top of the page gives you access to all of the major areas and objects in Application X.
 
+![Navigation Toolbar](https://github.com/rayzor88/Sample_TechDocs/blob/main/002_Navigation_Toolbar.jpg)
+
+### Management Toolbar
+
+The management toolbar is located to the right of the navigation toolbar.
+
+![Management Toolbar](https://github.com/rayzor88/Sample_Techdocs/blob/main/003_Management_Toolbar.jpg)
+
 
 
 
