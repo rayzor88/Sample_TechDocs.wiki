@@ -4,3 +4,6 @@ This wiki demonstrates an example of how to write technical documentation using 
 
 Note that the auto-generated sidebar shows the pages in the wrong order, so additional work is required to put them in the correct order (as shown in this example).
 
+For further information, feel free to contact me: [ray_springer@hotmail.com](mailto:ray_springer@hotmail.com)
+
+
