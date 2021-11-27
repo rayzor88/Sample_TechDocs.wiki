@@ -1,4 +1,4 @@
-# Welcome to the Sample Technical Documentation Wiki!
+# Welcome to the Sample Technical Documentation Wiki
 
 This wiki demonstrates an example of how to write technical documentation using the Wiki features in GitHub. The sample is shown on additional linked pages. The intent is to show simple documentation that includes headings, body text, lists, tables, and images.
 
