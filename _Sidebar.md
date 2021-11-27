@@ -1,4 +1,4 @@
-# Directory
+# Table of Contents
 ## [Sample Technical Documentation][techdocs]
 ## [Application X Basics][appx]
 ## [User Interface Tools][uif]
